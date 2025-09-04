@@ -42,7 +42,7 @@ const Cards = () => {
     <div>
       <div className="flex justify-between px-2 items-center">
         <div>
-        <h1 className="text-3xl font-bold">Products</h1>
+        <h1 className="text-3xl font-bold">Cars</h1>
       <p className="text-[15px] mt-2">Manage your products</p>
       </div>
       <Button onClick={() => setShowModal(true)}>
